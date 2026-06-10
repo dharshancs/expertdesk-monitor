@@ -79,7 +79,7 @@ Accounts are pulled from a remote JSON file at startup. Row 0 is headers. Each d
 | Account_name | label for this account |
 | Username | login email |
 | Password | password |
-| Status | true = active |
-| accept_option | true = auto-click accept |
+| Status | whether the account is enabled for monitoring |
+| accept_option | true = auto-click accept question before notifying|
 | user_both_chatID | Telegram chat ID for alerts |
 | user_both_token | Telegram bot token for this user |
